@@ -59,7 +59,7 @@ Procuro uma oportunidade de iniciar no mercado de trabalho de desenvolvimento.
 
 ## 👀 tecnologias que estou com objetivo de aprender no futuro
 
-<img align="left" alt="Angular" title="Angular" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-plain-wordmark.svg" />
+<img align="left" alt="Angular" title="Angular" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original-wordmark.svg" />
 
 <img align="left" alt="MySQL" title="MySQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-plain-wordmark.svg" />
 
