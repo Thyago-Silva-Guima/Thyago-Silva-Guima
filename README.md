@@ -38,7 +38,7 @@ Procuro uma oportunidade de iniciar no mercado de trabalho de desenvolvimento.
 
 <img align="left" alt="Ruby" title="Ruby" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-plain.svg" />
 
-<img align="left" alt="PHP" title="PHP" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-plain.svg" />
+<img align="left" alt="PHP" title="PHP" width="50px"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
 
 <img align="left" alt="C#" title="C#" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-line.svg" />
 
